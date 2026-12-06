@@ -1,5 +1,5 @@
 # onionlib
-(probably) a useless library for lua and java
+(probably) a useless library for lua
 
 # Lua Features for 1.0 (initial release)
 
